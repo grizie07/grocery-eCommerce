@@ -1,0 +1,173 @@
+.checkout-page {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* ================= CARD ================= */
+.checkout-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px; /* SAME spacing between sections */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= SECTION HEADER ================= */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px; /* SAME spacing below header */
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* THEME GREEN ICONS */
+.section-icon {
+  color: #16a34a;
+  font-size: 18px;
+}
+
+/* ================= ADD ADDRESS BUTTON ================= */
+.add-address-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #16a34a;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.add-address-btn:hover {
+  text-decoration: underline;
+}
+
+/* ================= ADDRESS GRID ================= */
+.address-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+/* ADDRESS CARD */
+.address-card {
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.address-card:hover {
+  border-color: #bbf7d0;
+}
+
+.address-card.active {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.address-card h4 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.address-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.address-card .phone {
+  margin-top: 6px;
+  color: #111827;
+}
+
+/* ================= DELIVERY SLOT ================= */
+.slot-grid {
+  margin-top: 20px; /* ✅ SAME spacing as old code */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.slot-btn {
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.slot-btn.active {
+  border-color: #16a34a;
+  background: #f0fdf4;
+  font-weight: 600;
+}
+
+/* ================= PAYMENT ================= */
+.payment-options {
+  margin-top: 20px; /* ✅ SAME spacing as old code */
+  display: grid;
+  gap: 14px;
+}
+
+.payment-card {
+  padding: 16px;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.payment-card.active {
+  border-color: #16a34a;
+  background: #f0fdf4;
+  font-weight: 600;
+}
+
+/* ================= PLACE ORDER ================= */
+.place-order-btn {
+  width: 100%;
+  padding: 16px;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  margin-top: 18px;
+}
+
+.place-order-btn:hover {
+  background: #15803d;
+}
+
+/* ================= TEXT ================= */
+.muted-text {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.error {
+  color: #dc2626;
+  margin-bottom: 12px;
+}

@@ -1,0 +1,116 @@
+/* AUTH PAGES (Login & Register) */
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* ✅ BACKGROUND IMAGE */
+  background: 
+    linear-gradient(
+      rgba(255, 255, 255, 0.85),
+      rgba(255, 255, 255, 0.85)
+    ),
+    url("frontend/src/assets/download (3).jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* ✅ NEW: SINGLE CENTERED COLUMN */
+.auth-container {
+  display: flex;
+  flex-direction: column;   /* 🔥 stack vertically */
+  align-items: center;      /* 🔥 center horizontally */
+}
+
+/* ICON */
+.auth-icon {
+  font-size: 42px;
+  color: #16a34a;
+  margin-bottom: 12px;
+}
+
+/* TITLE */
+.auth-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* AUTH CARD */
+.auth-card {
+  background: white;
+  padding: 32px;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* FORM GROUP */
+.auth-group {
+  margin-bottom: 18px;
+}
+
+.auth-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.auth-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.auth-group input:focus {
+  outline: none;
+  border-color: #16a34a;
+}
+
+/* BUTTON */
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background: #16a34a;
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background: #15803d;
+}
+
+/* FOOTER */
+.auth-footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.auth-footer a {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+/* ROLE SELECT (REGISTER) */
+.auth-card select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}

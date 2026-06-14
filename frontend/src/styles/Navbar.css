@@ -1,0 +1,96 @@
+/* =========================
+   NAVBAR WRAPPER
+========================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 64px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+
+  display: flex;
+  width: 100%;
+}
+
+/* =========================
+   NAVBAR INNER
+========================= */
+.navbar-inner {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding: 0 3vw;
+
+  display: flex;
+  align-items: center;
+}
+
+/* =========================
+   LOGO
+========================= */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 22px;
+  font-weight: 700;
+  color: #16a34a;
+  text-decoration: none;
+}
+
+.logo-icon {
+  font-size: 26px;
+  color: #16a34a;
+}
+
+/* =========================
+   NAV LINKS (RIGHT)
+========================= */
+.nav-links {
+  margin-left: auto;   /* ✅ THIS pushes links to the right */
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #111827;
+  font-weight: 500;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-links a.active {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #15803d;
+}
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+.logout-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}

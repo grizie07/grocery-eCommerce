@@ -1,0 +1,148 @@
+/* ================= PAGE ================= */
+.scheduled-page {
+  max-width: 1200px;
+  margin: 48px auto;
+  padding: 0 72px;   /* ✅ ~2cm extra margin on BOTH sides */
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.scheduled-page h2 {
+  margin-bottom: 28px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ================= LIST ================= */
+.scheduled-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ================= CARD ================= */
+.scheduled-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 26px 32px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #16a34a;
+}
+
+/* ================= HEADER ================= */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.card-header h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-header small {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* ================= STATUS ================= */
+.status {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status.paused {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+/* ================= ITEMS ================= */
+.items {
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 14px;
+}
+
+.price {
+  font-weight: 600;
+  color: #16a34a;
+}
+
+/* ================= FOOTER ================= */
+.card-footer {
+  display: flex;
+  justify-content: space-between;  /* ✅ price left, button right */
+  align-items: center;
+}
+
+/* TOTAL */
+.total-amount {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: -4px; /* ✅ nudges price slightly UP */
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  min-width: 140px;        /* ✅ SAME SIZE */
+  height: 44px;            /* ✅ SAME HEIGHT */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+/* Pause */
+.btn.pause {
+  background: #374151;
+  color: #ffffff;
+}
+
+.btn.pause:hover {
+  background: #1f2937;
+}
+
+/* Resume */
+.btn.resume {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.btn.resume:hover {
+  background: #15803d;
+}
+
+/* ================= STATES ================= */
+.loading {
+  margin: 48px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.error {
+  color: #dc2626;
+  margin-bottom: 16px;
+}
